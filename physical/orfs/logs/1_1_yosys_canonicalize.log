@@ -1,0 +1,21 @@
+Yosys 0.68
+Using ABC speed script.
+1. Executing Liberty frontend: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+2. Executing Liberty frontend: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+3. Executing Verilog-2005 frontend: /work/repositories/rtl-learning/alu32/rtl/alu32.v
+4. Executing Verilog-2005 frontend: /OpenROAD-flow-scripts/flow/platforms/sky130hd/cells_clkgate_hd.v
+5. Executing HIERARCHY pass (managing design hierarchy).
+6. Executing AST frontend in derive mode using pre-parsed AST for module `\alu32'.
+6.1. Analyzing design hierarchy..
+6.2. Analyzing design hierarchy..
+7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Warning: Ignoring module alu32 because it contains processes (run 'proc' command first).
+8. Executing RTLIL backend.
+Warnings: 1 unique messages, 1 total
+End of script. Logfile hash: 51ac742d50, time: 2.48s, user: 0.53s, system: 0.37s, MEM: 48.25 MB peak
+Yosys 0.68
+Time spent: 78% 4x read_liberty (0 sec), 17% 2x write_rtlil (0 sec), ...
+Elapsed time: 0:02.51[h:]min:sec. CPU time: user 1.44 sys 0.63 (82%). Peak memory: 49664KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_1_yosys_canonicalize .rtlil        2        2     0.82       48 f8c51a3156

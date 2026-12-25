@@ -1,0 +1,25 @@
+ASIC ALU PROJECT — TOOLCHAIN
+============================
+
+Host:
+ProductName:	macOS
+ProductVersion:	12.7.6
+BuildVersion:	21H1320
+x86_64
+
+Docker:
+Docker version 27.0.3, build 7d4bcd8
+
+ORFS Docker image:
+Image ID: sha256:f94eed4f91b16ac3abdc28e16362f7ed3db24cde1a519226f3d48ea9e1222d4e
+
+Tools inside ORFS:
+OPENROAD: /OpenROAD-flow-scripts/tools/OpenROAD
+OpenROAD:
+26Q4-4490-g51b519df38 
+
+Yosys:
+Yosys 0.68
+
+ORFS Git revision:
+Not available

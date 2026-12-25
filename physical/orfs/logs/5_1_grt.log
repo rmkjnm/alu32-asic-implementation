@@ -1,0 +1,433 @@
+OpenROAD 26Q4-4490-g51b519df38 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1797541142-ed1652ed.blib
+read_db ./results/sky130hd/alu32/base/4_cts.odb
+read_sdc ./results/sky130hd/alu32/base/4_cts.sdc
+source /OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+pin_access
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   alu32
+Die area:                 ( 0 0 ) ( 183630 183630 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     1878
+Number of terminals:      105
+Number of snets:          2
+Number of nets:           1602
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 155.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 34242.
+[INFO DRT-0033] mcon shape region query size = 17176.
+[INFO DRT-0033] met1 shape region query size = 4963.
+[INFO DRT-0033] via shape region query size = 2180.
+[INFO DRT-0033] met2 shape region query size = 1349.
+[INFO DRT-0033] via2 shape region query size = 1744.
+[INFO DRT-0033] met3 shape region query size = 1370.
+[INFO DRT-0033] via3 shape region query size = 1744.
+[INFO DRT-0033] met4 shape region query size = 534.
+[INFO DRT-0033] via4 shape region query size = 85.
+[INFO DRT-0033] met5 shape region query size = 111.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0078]   Complete 1315 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0081]   Complete 155 unique inst patterns.
+[INFO DRT-0084]   Complete 1007 groups.
+#scanned instances     = 1878
+#unique  instances     = 155
+#stdCellGenAp          = 5796
+#stdCellValidPlanarAp  = 54
+#stdCellValidViaAp     = 4155
+#stdCellPinNoAp        = 6
+#stdCellPinCnt         = 5469
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:21, elapsed time = 00:00:22, memory = 129.86 (MB), peak = 129.86 (MB)
+Took 23 seconds: pin_access
+set_global_routing_layer_adjustment met1 0.10000000149011612
+set_global_routing_layer_adjustment met2 0.10000000149011612
+set_global_routing_layer_adjustment met3 0.10000000149011612
+set_global_routing_layer_adjustment met4 0.10000000149011612
+set_global_routing_layer_adjustment met5 0.10000000149011612
+global_route -congestion_report_file ./reports/sky130hd/alu32/base/congestion.rpt -congestion_iterations 10 -congestion_report_iter_step 5 -verbose -use_cugr
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 654
+[INFO GRT-0019] Found 0 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 50
+Design statistics
+Nets:                1547
+Special nets:        2
+Routing layers:      6
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      10028          9025          10.00%
+met2       Vertical         9422          8480          10.00%
+met3       Horizontal       6120          5508          10.00%
+met4       Vertical         4075          3667          10.01%
+met5       Horizontal        700           650          7.14%
+---------------------------------------------------------------
+
+Stage 1: Pattern routing.
+Stage 2: Re-route of nets with negative slack.
+Routing statistics
+Wire length:           146446
+Total via count:       8224
+Total congestion:      0.00
+Min resource:          0.00
+Bottleneck:            (5, 0, 2)
+[INFO GRT-0130] CUGR congestion report:
+Layer   Dir     Resource     Wire Dmd      Via Dmd    Total Dmd  Usage (%)
+--------------------------------------------------------------------------
+li1       V         0.00         0.00         0.00         0.00       0.00
+met1      H      9025.23      3075.00       440.29      3515.29      38.95
+met2      V      8479.75      3192.00       312.61      3504.61      41.33
+met3      H      5508.17       414.00        53.11       467.11       8.48
+met4      V      3667.50       485.00        22.92       507.92      13.85
+met5      H       650.00        18.00         3.29        21.29       3.28
+--------------------------------------------------------------------------
+Total           27330.65      7184.00       832.21      8016.21      29.33
+[INFO GRT-0018] Total wirelength: 75782 um
+[INFO GRT-0014] Routed nets: 1547
+[INFO GRT-0303] Global routing runtime = 00:00:00, cpu time = 00:00:00
+[WARNING STA-0450] virtual clock virtual_clk can not be propagated.
+estimate_parasitics
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |      1602
+       10 |     +0.0% |       0 |       0 |             0 |      1592
+       20 |     +0.0% |       0 |       0 |             0 |      1582
+       30 |     +0.0% |       0 |       0 |             0 |      1572
+       40 |     +0.0% |       0 |       0 |             0 |      1562
+       50 |     +0.0% |       0 |       0 |             0 |      1552
+       60 |     +0.0% |       0 |       0 |             0 |      1542
+       70 |     +0.0% |       0 |       0 |             0 |      1532
+       80 |     +0.0% |       0 |       0 |             0 |      1522
+       90 |     +0.0% |       0 |       0 |             0 |      1512
+      100 |     +0.0% |       0 |       0 |             0 |      1502
+      110 |     +0.0% |       0 |       0 |             0 |      1492
+      120 |     +0.0% |       0 |       0 |             0 |      1482
+      130 |     +0.0% |       0 |       0 |             0 |      1472
+      140 |     +0.0% |       0 |       0 |             0 |      1462
+      150 |     +0.0% |       0 |       0 |             0 |      1452
+      160 |     +0.0% |       0 |       0 |             0 |      1442
+      170 |     +0.0% |       0 |       0 |             0 |      1432
+      180 |     +0.0% |       0 |       0 |             0 |      1422
+      190 |     +0.0% |       0 |       0 |             0 |      1412
+      200 |     +0.0% |       0 |       0 |             0 |      1402
+      210 |     +0.0% |       0 |       0 |             0 |      1392
+      220 |     +0.0% |       0 |       0 |             0 |      1382
+      230 |     +0.0% |       0 |       0 |             0 |      1372
+      240 |     +0.0% |       0 |       0 |             0 |      1362
+      250 |     +0.0% |       0 |       0 |             0 |      1352
+      260 |     +0.0% |       0 |       0 |             0 |      1342
+      270 |     +0.0% |       0 |       0 |             0 |      1332
+      280 |     +0.0% |       0 |       0 |             0 |      1322
+      290 |     +0.0% |       0 |       0 |             0 |      1312
+      300 |     +0.0% |       0 |       0 |             0 |      1302
+      310 |     +0.0% |       0 |       0 |             0 |      1292
+      320 |     +0.0% |       0 |       0 |             0 |      1282
+      330 |     +0.0% |       0 |       0 |             0 |      1272
+      340 |     +0.0% |       0 |       0 |             0 |      1262
+      350 |     +0.0% |       0 |       0 |             0 |      1252
+      360 |     +0.0% |       0 |       0 |             0 |      1242
+      370 |     +0.0% |       0 |       0 |             0 |      1232
+      380 |     +0.0% |       0 |       0 |             0 |      1222
+      390 |     +0.0% |       0 |       0 |             0 |      1212
+      400 |     +0.0% |       0 |       0 |             0 |      1202
+      410 |     +0.0% |       0 |       0 |             0 |      1192
+      420 |     +0.0% |       0 |       0 |             0 |      1182
+      430 |     +0.0% |       0 |       0 |             0 |      1172
+      440 |     +0.0% |       0 |       0 |             0 |      1162
+      450 |     +0.0% |       0 |       0 |             0 |      1152
+      460 |     +0.0% |       0 |       0 |             0 |      1142
+      470 |     +0.0% |       0 |       0 |             0 |      1132
+      480 |     +0.0% |       0 |       0 |             0 |      1122
+      490 |     +0.0% |       0 |       0 |             0 |      1112
+      500 |     +0.0% |       0 |       0 |             0 |      1102
+      510 |     +0.0% |       0 |       0 |             0 |      1092
+      520 |     +0.0% |       0 |       0 |             0 |      1082
+      530 |     +0.0% |       0 |       0 |             0 |      1072
+      540 |     +0.0% |       0 |       0 |             0 |      1062
+      550 |     +0.0% |       0 |       0 |             0 |      1052
+      560 |     +0.0% |       0 |       0 |             0 |      1042
+      570 |     +0.0% |       0 |       0 |             0 |      1032
+      580 |     +0.0% |       0 |       0 |             0 |      1022
+      590 |     +0.0% |       0 |       0 |             0 |      1012
+      600 |     +0.0% |       0 |       0 |             0 |      1002
+      610 |     +0.0% |       0 |       0 |             0 |       992
+      620 |     +0.0% |       0 |       0 |             0 |       982
+      630 |     +0.0% |       0 |       0 |             0 |       972
+      640 |     +0.0% |       0 |       0 |             0 |       962
+      650 |     +0.0% |       0 |       0 |             0 |       952
+      660 |     +0.0% |       0 |       0 |             0 |       942
+      670 |     +0.0% |       0 |       0 |             0 |       932
+      680 |     +0.0% |       0 |       0 |             0 |       922
+      690 |     +0.0% |       0 |       0 |             0 |       912
+      700 |     +0.0% |       0 |       0 |             0 |       902
+      710 |     +0.0% |       0 |       0 |             0 |       892
+      720 |     +0.0% |       0 |       0 |             0 |       882
+      730 |     +0.0% |       0 |       0 |             0 |       872
+      740 |     +0.0% |       0 |       0 |             0 |       862
+      750 |     +0.0% |       0 |       0 |             0 |       852
+      760 |     +0.0% |       0 |       0 |             0 |       842
+      770 |     +0.0% |       0 |       0 |             0 |       832
+      780 |     +0.0% |       0 |       0 |             0 |       822
+      790 |     +0.0% |       0 |       0 |             0 |       812
+      800 |     +0.0% |       0 |       0 |             0 |       802
+      810 |     +0.0% |       0 |       0 |             0 |       792
+      820 |     +0.0% |       0 |       0 |             0 |       782
+      830 |     +0.0% |       0 |       0 |             0 |       772
+      840 |     +0.0% |       0 |       0 |             0 |       762
+      850 |     +0.0% |       0 |       0 |             0 |       752
+      860 |     +0.0% |       0 |       0 |             0 |       742
+      870 |     +0.0% |       0 |       0 |             0 |       732
+      880 |     +0.0% |       0 |       0 |             0 |       722
+      890 |     +0.0% |       0 |       0 |             0 |       712
+      900 |     +0.0% |       0 |       0 |             0 |       702
+      910 |     +0.0% |       0 |       0 |             0 |       692
+      920 |     +0.0% |       0 |       0 |             0 |       682
+      930 |     +0.0% |       0 |       0 |             0 |       672
+      940 |     +0.0% |       0 |       0 |             0 |       662
+[WARNING RSZ-0104] Net _1462_ only has one pin. Check if it is intended to be dangling.
+      950 |     +0.0% |       0 |       0 |             0 |       652
+      960 |     +0.0% |       0 |       0 |             0 |       642
+      970 |     +0.0% |       0 |       0 |             0 |       632
+      980 |     +0.0% |       0 |       0 |             0 |       622
+      990 |     +0.0% |       0 |       0 |             0 |       612
+     1000 |     +0.0% |       0 |       0 |             0 |       602
+     1010 |     +0.0% |       0 |       0 |             0 |       592
+     1020 |     +0.0% |       0 |       0 |             0 |       582
+     1030 |     +0.0% |       0 |       0 |             0 |       572
+     1040 |     +0.0% |       0 |       0 |             0 |       562
+     1050 |     +0.0% |       0 |       0 |             0 |       552
+     1060 |     +0.0% |       0 |       0 |             0 |       542
+     1070 |     +0.0% |       0 |       0 |             0 |       532
+     1080 |     +0.0% |       0 |       0 |             0 |       522
+     1090 |     +0.0% |       0 |       0 |             0 |       512
+     1100 |     +0.0% |       0 |       0 |             0 |       502
+     1110 |     +0.0% |       0 |       0 |             0 |       492
+     1120 |     +0.0% |       0 |       0 |             0 |       482
+     1130 |     +0.0% |       0 |       0 |             0 |       472
+     1140 |     +0.0% |       0 |       0 |             0 |       462
+     1150 |     +0.0% |       0 |       0 |             0 |       452
+     1160 |     +0.0% |       0 |       0 |             0 |       442
+[WARNING RSZ-0104] Net _1471_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1469_ only has one pin. Check if it is intended to be dangling.
+     1170 |     +0.0% |       0 |       0 |             0 |       432
+[WARNING RSZ-0104] Net _1467_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1465_ only has one pin. Check if it is intended to be dangling.
+     1180 |     +0.0% |       0 |       0 |             0 |       422
+[WARNING RSZ-0104] Net _1464_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1463_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1460_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1459_ only has one pin. Check if it is intended to be dangling.
+     1190 |     +0.0% |       0 |       0 |             0 |       412
+[WARNING RSZ-0104] Net _1458_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1457_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1456_ only has one pin. Check if it is intended to be dangling.
+     1200 |     +0.0% |       0 |       0 |             0 |       402
+[WARNING RSZ-0104] Net _1454_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1453_ only has one pin. Check if it is intended to be dangling.
+     1210 |     +0.0% |       0 |       0 |             0 |       392
+[WARNING RSZ-0104] Net _1452_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1451_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1450_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1449_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1448_ only has one pin. Check if it is intended to be dangling.
+     1220 |     +0.0% |       0 |       0 |             0 |       382
+[WARNING RSZ-0104] Net _1446_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1444_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1442_ only has one pin. Check if it is intended to be dangling.
+     1230 |     +0.0% |       0 |       0 |             0 |       372
+[WARNING RSZ-0104] Net _1440_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1439_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1438_ only has one pin. Check if it is intended to be dangling.
+     1240 |     +0.0% |       0 |       0 |             0 |       362
+[WARNING RSZ-0104] Net _1437_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1436_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1435_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1434_ only has one pin. Check if it is intended to be dangling.
+     1250 |     +0.0% |       0 |       0 |             0 |       352
+[WARNING RSZ-0104] Net _1432_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1431_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1430_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1429_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1427_ only has one pin. Check if it is intended to be dangling.
+     1260 |     +0.0% |       0 |       0 |             0 |       342
+[WARNING RSZ-0104] Net _1425_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1424_ only has one pin. Check if it is intended to be dangling.
+     1270 |     +0.0% |       0 |       0 |             0 |       332
+[WARNING RSZ-0104] Net _1422_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1419_ only has one pin. Check if it is intended to be dangling.
+     1280 |     +0.0% |       0 |       0 |             0 |       322
+     1290 |     +0.0% |       0 |       0 |             0 |       312
+     1300 |     +0.0% |       0 |       0 |             0 |       302
+     1310 |     +0.0% |       0 |       0 |             0 |       292
+     1320 |     +0.0% |       0 |       0 |             0 |       282
+     1330 |     +0.0% |       0 |       0 |             0 |       272
+     1340 |     +0.0% |       0 |       0 |             0 |       262
+     1350 |     +0.0% |       0 |       0 |             0 |       252
+     1360 |     +0.0% |       0 |       0 |             0 |       242
+     1370 |     +0.0% |       0 |       0 |             0 |       232
+     1380 |     +0.0% |       0 |       0 |             0 |       222
+[WARNING RSZ-0104] Net _1470_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1468_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1466_ only has one pin. Check if it is intended to be dangling.
+     1390 |     +0.0% |       0 |       0 |             0 |       212
+[WARNING RSZ-0104] Net _1461_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1455_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1447_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1445_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1443_ only has one pin. Check if it is intended to be dangling.
+     1400 |     +0.0% |       0 |       0 |             0 |       202
+[WARNING RSZ-0104] Net _1441_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1433_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1428_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1426_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1423_ only has one pin. Check if it is intended to be dangling.
+     1410 |     +0.0% |       0 |       0 |             0 |       192
+[WARNING RSZ-0104] Net _1421_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1420_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1418_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _1417_ only has one pin. Check if it is intended to be dangling.
+     1420 |     +0.0% |       0 |       0 |             0 |       182
+     1430 |     +0.0% |       0 |       0 |             0 |       172
+     1440 |     +0.0% |       0 |       0 |             0 |       162
+     1450 |     +0.0% |       0 |       0 |             0 |       152
+     1460 |     +0.0% |       0 |       0 |             0 |       142
+     1470 |     +0.0% |       0 |       0 |             0 |       132
+     1480 |     +0.0% |       0 |       0 |             0 |       122
+     1490 |     +0.0% |       0 |       0 |             0 |       112
+     1500 |     +0.0% |       0 |       0 |             0 |       102
+     1510 |     +0.0% |       0 |       0 |             0 |        92
+     1520 |     +0.0% |       0 |       0 |             0 |        82
+     1530 |     +0.0% |       0 |       0 |             0 |        72
+     1540 |     +0.0% |       0 |       0 |             0 |        62
+     1550 |     +0.0% |       0 |       0 |             0 |        52
+     1560 |     +0.0% |       0 |       0 |             0 |        42
+     1570 |     +0.0% |       0 |       0 |             0 |        32
+     1580 |     +0.0% |       0 |       0 |             0 |        22
+     1590 |     +0.0% |       0 |       0 |             0 |        12
+     1600 |     +0.0% |       0 |       0 |             0 |         2
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 0.37s
+global_route -start_incremental
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 32.3%
+[INFO DPL-0501] Legalized with 0 moves: displacement total 0.0 u, max 0.0 u; HPWL 42760.3 -> 42760.3 u (+0.0 %).
+[INFO DPL-0500] Runtime: 0.02s
+global_route -end_incremental -congestion_report_file ./reports/sky130hd/alu32/base/congestion_post_repair_design.rpt
+Repair setup and hold violations...
+estimate_parasitics
+repair_timing -setup_margin 0 -hold_margin 0 -repair_tns 100 -match_cell_footprint -verbose
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 0.12s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.01s
+global_route -start_incremental
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 32.3%
+[INFO DPL-0501] Legalized with 0 moves: displacement total 0.0 u, max 0.0 u; HPWL 42760.3 -> 42760.3 u (+0.0 %).
+[INFO DPL-0500] Runtime: 0.01s
+check_placement -placeable -verbose
+global_route -end_incremental -congestion_report_file ./reports/sky130hd/alu32/base/congestion_post_repair_timing.rpt
+estimate_parasitics
+Repair antennas...
+[INFO GRT-0012] Found 0 antenna violations.
+check_placement -placeable -verbose
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Estimate parasitics...
+estimate_parasitics
+Report metrics stage 5, global route...
+No registers in design
+
+==========================================================================
+global route report_design_area
+--------------------------------------------------------------------------
+Design area 10499 um^2 32% utilization.
+[INFO FLW-0007] clock virtual_clk period 10.000000
+[INFO FLW-0008] Clock virtual_clk period 6.538
+[INFO FLW-0009] Clock virtual_clk slack 3.118
+write_sdc -no_timestamp ./results/sky130hd/alu32/base/updated_clks.sdc
+[WARNING STA-0450] virtual clock virtual_clk can not be propagated.
+[INFO FLW-0011] Path endpoint path count 90
+write_sdc -no_timestamp ./results/sky130hd/alu32/base/5_1_grt.sdc
+write_db ./results/sky130hd/alu32/base/5_1_grt.odb
+Elapsed time: 0:28.76[h:]min:sec. CPU time: user 97.12 sys 0.41 (339%). Peak memory: 222472KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_1_grt                .odb         28       98     3.39      217 ce7453d39b
+5_1_grt                .sdc                                       1717f44208

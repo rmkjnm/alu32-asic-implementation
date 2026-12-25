@@ -1,0 +1,3 @@
+violation type: Metal Spacing
+	srcs: net:B[15] net:VSS
+	bbox = (70.0000, 182.4250) - (70.0800, 182.5100) on Layer met2
